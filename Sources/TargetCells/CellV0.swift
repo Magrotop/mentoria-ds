@@ -37,7 +37,7 @@ public struct CellV0: View {
                 // 2. Define o fundo com bordas arredondadas (ex: raio de 16)
         .background(
             RoundedRectangle(cornerRadius: 16)
-                .fill(Color(.secondarySystemGroupedBackground)) // Cor ideal para células
+                .fill(Color(.systemGroupedBackground)) // Cor ideal para células
         )
     }
 }
